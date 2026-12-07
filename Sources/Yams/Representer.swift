@@ -8,6 +8,10 @@
 
 import Foundation
 
+#if os(WASI)
+private let DBL_DECIMAL_DIG: Int32 = 17
+#endif
+
 public extension Node {
     /// Initialize a `Node` with a value of `NodeRepresentable`.
     ///
